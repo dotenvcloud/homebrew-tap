@@ -5,15 +5,15 @@
 class DotenvCli < Formula
   desc "Secure environment variable management CLI"
   homepage "https://dotenv.cloud"
-  version "1.6.3"
+  version "1.6.4"
   license "MIT"
 
   depends_on "ca-certificates" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.3/dotenv-cli_1.6.3_darwin_amd64.tar.gz"
-      sha256 "2627a9cd0e748b8fccdbe53ee257e1827b476ebf6ca6ed5eff45e7d310f45dc4"
+      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.4/dotenv-cli_1.6.4_darwin_amd64.tar.gz"
+      sha256 "78ebca2625d535ce1177a2dca8d8eebd90a91d51ef3b456fb57ad307ed2ab936"
 
       define_method(:install) do
         bin.install "dotenv"
@@ -24,8 +24,8 @@ class DotenvCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.3/dotenv-cli_1.6.3_darwin_arm64.tar.gz"
-      sha256 "b3fb7f031021fcd8a06f9f9ebb62bafd7d80786b309e1719fac8f0fb11cbd17b"
+      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.4/dotenv-cli_1.6.4_darwin_arm64.tar.gz"
+      sha256 "3535aa12b8b52a67f1dd94a62c7bd64c2ce250d1bb0f037c14c9c9b89c7438ae"
 
       define_method(:install) do
         bin.install "dotenv"
@@ -39,8 +39,8 @@ class DotenvCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.3/dotenv-cli_1.6.3_linux_amd64.tar.gz"
-      sha256 "ae0785f48ccb655c2f6fc9505a3bd00dded7eed0d5e9294ce58d8315b87329a0"
+      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.4/dotenv-cli_1.6.4_linux_amd64.tar.gz"
+      sha256 "8079c56199525758a60d38c00afc99efe8a4ea3f3b7098197c7bffa5d1cde2aa"
       define_method(:install) do
         bin.install "dotenv"
 
@@ -50,8 +50,8 @@ class DotenvCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.3/dotenv-cli_1.6.3_linux_arm64.tar.gz"
-      sha256 "ac998a689cfa5bceca77e5ae5e4b4520818d2632c681760e4985445ec2ec8f69"
+      url "https://github.com/dotenvcloud/cli/releases/download/v1.6.4/dotenv-cli_1.6.4_linux_arm64.tar.gz"
+      sha256 "63939e20f483ec719b6ced21980cfe768b02c980ddb2b9176b8ab2ab774e7b47"
       define_method(:install) do
         bin.install "dotenv"
 
